@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ご注文ありがとうございました | KUROMARU COFFEE</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#F5F1E8;
+    --card:#FDFBF6;
+    --ink:#241A12;
+    --ink-soft:#5C4A3A;
+    --line:#E2D9C8;
+    --accent:#B5482E;
+    --mono:'IBM Plex Mono',monospace;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Zen Kaku Gothic New',sans-serif;
+    font-size:15px;
+    line-height:1.9;
+    -webkit-font-smoothing:antialiased;
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+  }
+  header{
+    display:flex;align-items:baseline;justify-content:space-between;
+    padding:22px 24px 18px;
+    border-bottom:1px solid var(--line);
+  }
+  .brand{
+    font-family:'Shippori Mincho',serif;
+    font-size:20px;font-weight:600;letter-spacing:.06em;
+    text-decoration:none;
+  }
+  .brand small{
+    display:block;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:10px;font-weight:400;letter-spacing:.3em;
+    color:var(--ink-soft);
+  }
+  header .nav{
+    font-family:var(--mono);font-size:11px;letter-spacing:.2em;
+    color:var(--ink-soft);text-decoration:none;
+  }
+  main{
+    flex:1;
+    max-width:680px;width:100%;
+    margin:0 auto;padding:80px 24px 60px;
+    text-align:center;
+  }
+  .step{
+    font-family:var(--mono);
+    font-size:11px;letter-spacing:.25em;
+    color:var(--accent);
+    margin-bottom:24px;
+  }
+  h1{
+    font-family:'Shippori Mincho',serif;
+    font-size:30px;font-weight:600;
+    line-height:1.5;
+    margin-bottom:28px;
+  }
+  .lead{
+    color:var(--ink-soft);
+    margin-bottom:48px;
+  }
+  .note{
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:8px;
+    padding:32px 28px;
+    text-align:left;
+    margin-bottom:48px;
+  }
+  .note h2{
+    font-family:'Shippori Mincho',serif;
+    font-size:16px;font-weight:600;
+    margin-bottom:14px;
+  }
+  .note p{
+    font-size:13.5px;color:var(--ink-soft);
+  }
+  .note .num{
+    font-family:var(--mono);color:var(--accent);
+    margin-right:8px;
+  }
+  .home{
+    display:inline-block;
+    font-family:var(--mono);
+    font-size:12px;letter-spacing:.2em;
+    color:var(--paper);
+    background:var(--ink);
+    padding:16px 44px;
+    border-radius:999px;
+    text-decoration:none;
+    transition:opacity .2s;
+  }
+  .home:hover{opacity:.8;}
+  footer{
+    border-top:1px solid var(--line);
+    padding:20px 24px;
+    text-align:center;
+    font-family:var(--mono);
+    font-size:10px;letter-spacing:.2em;
+    color:var(--ink-soft);
+  }
+  @media (max-width:600px){
+    h1{font-size:24px;}
+    main{padding:56px 20px 48px;}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="brand" href="./">KUROMARU COFFEE<small>DRIP TO TRIP</small></a>
+  <a class="nav" href="./">BACK TO SHOP</a>
+</header>
+
+<main>
+  <div class="step">ORDER COMPLETE</div>
+  <h1>ご注文ありがとうございました。</h1>
+  <p class="lead">
+    ご注文を受け付けました。<br>
+    焙煎の準備ができ次第、お知らせしたメールアドレスへご案内します。
+  </p>
+
+  <div class="note">
+    <h2>これからの流れ</h2>
+    <p><span class="num">01</span> Squareの決済完了メールが届きます（受領書のご確認をお願いします）</p>
+    <p><span class="num">02</span> ご注文順に、豆を量り、ひとつずつ焙煎します</p>
+    <p><span class="num">03</span> 発送のご案内をメールでお送りします</p>
+  </div>
+
+  <a class="home" href="./">オンラインショップへ戻る</a>
+</main>
+
+<footer>
+  KUROMARU COFFEE — 一杯で、旅する。
+</footer>
+
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
